@@ -1,0 +1,28 @@
+{
+    "users": {
+        "Vasco": {
+            "hash": "31488e934fa58a7002c6024a2583e38b98f173dcfc9e6f9c55743c5e0b832702",
+            "salt": "36bda75d8881ce210ca47ba953e4fc23",
+            "notes": [
+                {
+                    "titulo": "Nota",
+                    "conteudo_cifrado": "gAAAAABrKY_qmbDuLtSoqW17Szcq-Kd-5WM8KIKNntA7sIyHnyKQTo2f84Pdve0UaIkH3BAjLscb10ZVfq132RRpBUBUZbSLG8aiQChCgC1Jlj8TCPdHGo4YozBE8b6FpogjxOjODTTzji6QhDifiBU0054MIn7RBsOHwD4ngNL4iiulkoD7oVPCGecNRdLB6lxC0ihdGhu_AkyXVYopz1fxq8sxRjIsUyPHEFaVWOMFUEX7cTqyv-4="
+                }
+            ]
+        },
+        "fran_teste": {
+            "hash": "c28bc3837b7b2173aabc5d2f384233988a0bff2d8c96a99646629e6a9d79501c",
+            "salt": "c6e4c52bfc9d535f0f0e93fb8e0bc18c",
+            "notes": [
+                {
+                    "titulo": "título nota",
+                    "conteudo_cifrado": "gAAAAABrK8hACgjrSie0xnF2YjIbUPv3pNpNqOs4AQEH_t3W5EQ0uoE084Oj-Vt09QaIyIHSBZsLIzqG0oJX-k9xZqsrOw9hgA=="
+                },
+                {
+                    "titulo": "nota2",
+                    "conteudo_cifrado": "gAAAAABrK8iRfmoAHFphQvSrOASO2xt-NPDEHWePHd_I3yoVZIyLmWV76CkVGBaV2zOqQEvoVoNAHLeHcT2mHx7wF16r0_PfuA=="
+                }
+            ]
+        }
+    }
+}
